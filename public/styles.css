@@ -673,3 +673,66 @@ img{max-width:100%}
     .prop-contact{flex-direction:column}
     .content-blocks-grid{grid-template-columns:1fr}
 }
+/* FIX MOBILE HERO LAYOUT */
+@media (max-width: 768px) {
+    .hero {
+        min-height: auto;
+        padding: 100px 14px 45px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 18px;
+        overflow: visible;
+    }
+
+    .hero-content {
+        width: 100%;
+        padding: 10px 5px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(1.45rem, 5.5vw, 1.8rem);
+        line-height: 1.35;
+        margin-bottom: 12px;
+        overflow-wrap: break-word;
+    }
+
+    .hero-content p,
+    .hero-content .lead {
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin: 0 auto;
+        max-width: 100%;
+    }
+
+    .search-box {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 14px;
+        gap: 10px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .search-box select,
+    .search-box input,
+    .search-box button {
+        width: 100%;
+        min-width: 0;
+        min-height: 46px;
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .hero h1 {
+        font-size: 1.4rem;
+    }
+
+    .hero {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
