@@ -49,13 +49,16 @@
                     <h1 id="pageTitle"><i class="fas fa-tachometer-alt"></i> Tableau de bord</h1>
                     <div class="admin-breadcrumb" id="breadcrumb">Accueil / Tableau de bord</div>
                 </div>
+                
                 <div class="admin-header-right">
                     <button class="btn-header" onclick="refreshAllData()" title="Rafraichir"><i class="fas fa-sync-alt"></i></button>
                     <a href="/" class="btn-header" title="Voir le site"><i class="fas fa-globe"></i></a>
                     <button class="btn-header btn-header-logout" onclick="logout()" title="Deconnexion"><i class="fas fa-sign-out-alt"></i></button>
                 </div>
             </div>
-
+<button class="admin-back" onclick="window.location.href='/'">
+    <i class="fas fa-arrow-left"></i> Retour
+</button>
             <!-- DASHBOARD -->
             <div class="tab-content" id="tabDashboard">
                 <div class="quick-actions">
